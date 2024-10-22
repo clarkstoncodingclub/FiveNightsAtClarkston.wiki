@@ -1,3 +1,1 @@
 Home
-> Story
-> Mechanics
